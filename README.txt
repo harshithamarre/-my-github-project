@@ -1,2 +1,2 @@
-This is my first Git project.
+This is the updated line from FEATURE-A branch.
 Git helps track changes in files.

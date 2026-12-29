@@ -1,0 +1,54 @@
+
+GIT REBASE AND INTERACTIVE REBASE
+
+1. SIMPLE REBASE
+
+Git rebase is used to integrate changes from one branch into another.
+
+Command:
+git rebase main
+
+It moves the feature branch commits on top of the latest main branch commits.
+
+Advantages:
+- Maintains a linear commit history.
+- Avoids unnecessary merge commits.
+- Makes project history easier to understand.
+
+2. INTERACTIVE REBASE
+
+Interactive rebase is used to modify and clean up commit history.
+
+Command:
+git rebase -i HEAD~4
+
+Common commands:
+
+pick   - Keep a commit.
+reword - Change a commit message.
+squash - Combine commits.
+drop   - Delete a commit.
+
+3. REBASE VS MERGE
+
+Git Rebase:
+- Rewrites commit history.
+- Creates a linear history.
+- Useful for personal feature branches.
+
+Git Merge:
+- Combines changes from branches.
+- Preserves existing branch history.
+- Useful for shared team branches.
+
+4. BEST PRACTICES
+
+- Rebase personal feature branches before merging.
+- Avoid rebasing shared commits.
+- Use merge to integrate completed team work.
+- Always check git status before rebasing.
+
+CONCLUSION
+
+Git rebase helps maintain a clean and organized commit history.
+Interactive rebase provides control over individual commits.
